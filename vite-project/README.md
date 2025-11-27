@@ -28,7 +28,7 @@ JavaScript
 
 CSS
 
-Vite (или CRA — зависит от проекта)
+Vite
 
 # Скриншоты
 
